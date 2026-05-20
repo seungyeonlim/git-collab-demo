@@ -10,4 +10,4 @@ Git & GitHub 협업 실습용 저장소입니다.
 
 ## 메모
 
-TODO: 추후 작성 예정
+TODO: main에서 작업 중
